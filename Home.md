@@ -7,4 +7,6 @@ I found online this database of ROMS-except-casino-adult-mahjong: http://www.hyp
 
 so I just hacked a python script to get the list of filenames (MAME ROMS) in a directory which are NOT in that database
 
-feel free to use it (I just modified it to get a bash script file with "rm file.zip" to wipe them out of my recalbox setup)
+feel free to use it as you want (I just modified it to get a bash script file with "rm file.zip" to wipe them out of my recalbox setup); of course, you could have false positives and mark more roms than you wanted, but... I think you will still have enough games for a lifetime :) :)
+
+remember to modify it with the path to the XML database downloaded from hyperspin-fe.com and the path to your MAME roms folder
